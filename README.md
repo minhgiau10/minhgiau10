@@ -58,14 +58,14 @@
     <img src="https://img.icons8.com/?size=100&id=118497&format=png&color=000000" alt="minhgiau10-facebook" />
   </a>
   <a href="https://www.youtube.com/@RichDev0" target="blank">
-    <img src="https://img.icons8.com/bubbles/100/000000/youtube-squared.png" alt="minhgiau10-youtube" />
+    <img src="https://img.icons8.com/?size=100&id=19318&format=png&color=000000" alt="minhgiau10-youtube" />
   </a>
   <a href="https://www.linkedin.com/in/giau-huynh-218167396" target="blank">
-    <img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" alt="minhgiau10-linkedin" />
+    <img src="https://img.icons8.com/?size=100&id=13930&format=png&color=000000" alt="minhgiau10-linkedin" />
   </a>
 
   <a href="mailto:huynh.minhgiau.dev@gmail.com" target="top">
-    <img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="minhgiau10-email" />
+    <img src="https://img.icons8.com/?size=100&id=CXYJjRfKlwI9&format=png&color=000000" alt="minhgiau10-email" />
   </a>
 </div>
 
